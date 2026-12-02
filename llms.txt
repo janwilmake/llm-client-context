@@ -55,7 +55,6 @@
 - [Let Claude use your computer from the CLI](https://code.claude.com/docs/en/computer-use.md): Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS. Test native apps, debug visual issues, and automate GUI-only tools without leaving your terminal.
 - [Use Claude Code in VS Code](https://code.claude.com/docs/en/vs-code.md): Install and configure the Claude Code extension for VS Code. Get AI coding assistance with inline diffs, @-mentions, plan review, and keyboard shortcuts.
 - [JetBrains IDEs](https://code.claude.com/docs/en/jetbrains.md): Use Claude Code with JetBrains IDEs including IntelliJ, PyCharm, WebStorm, and more
-- [Claude Code in Slack](https://code.claude.com/docs/en/slack.md): What to use in place of the earlier Claude Code in Slack, on Team, Enterprise, Pro, Max, and Ultra plans.
 - [Claude Tag](https://code.claude.com/docs/en/claude-tag.md): Bring Claude into your team's Slack channels with Claude Tag and find its setup and usage documentation on claude.com.
 
 ##### Claude Code in the cloud
@@ -445,17 +444,17 @@
 
 ## Indexes
 
-- [French (221 pages)](https://code.claude.com/docs/_llms/fr.txt): Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources.
-- [German (221 pages)](https://code.claude.com/docs/_llms/de.txt): Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen.
-- [Italian (221 pages)](https://code.claude.com/docs/_llms/it.txt): Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse.
-- [Japanese (221 pages)](https://code.claude.com/docs/_llms/jp.txt): はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース.
-- [Spanish (221 pages)](https://code.claude.com/docs/_llms/es.txt): Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos.
-- [Korean (221 pages)](https://code.claude.com/docs/_llms/ko.txt): 시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스.
-- [Simplified Chinese (221 pages)](https://code.claude.com/docs/_llms/zh-cn.txt): 快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源.
-- [Traditional Chinese (221 pages)](https://code.claude.com/docs/_llms/zh-tw.txt): 快速入門, 使用 Claude Code 打造, 外掛, 管理, 設定, 參考資料, Agent SDK, 資源.
-- [Russian (221 pages)](https://code.claude.com/docs/_llms/ru.txt): Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы.
-- [Indonesian (221 pages)](https://code.claude.com/docs/_llms/id.txt): Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya.
-- [Brazilian Portuguese (221 pages)](https://code.claude.com/docs/_llms/pt-br.txt): Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos.
+- [French (220 pages)](https://code.claude.com/docs/_llms/fr.txt): Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources.
+- [German (220 pages)](https://code.claude.com/docs/_llms/de.txt): Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen.
+- [Italian (220 pages)](https://code.claude.com/docs/_llms/it.txt): Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse.
+- [Japanese (220 pages)](https://code.claude.com/docs/_llms/jp.txt): はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース.
+- [Spanish (220 pages)](https://code.claude.com/docs/_llms/es.txt): Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos.
+- [Korean (220 pages)](https://code.claude.com/docs/_llms/ko.txt): 시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스.
+- [Simplified Chinese (220 pages)](https://code.claude.com/docs/_llms/zh-cn.txt): 快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源.
+- [Traditional Chinese (220 pages)](https://code.claude.com/docs/_llms/zh-tw.txt): 快速入門, 使用 Claude Code 打造, 外掛, 管理, 設定, 參考資料, Agent SDK, 資源.
+- [Russian (220 pages)](https://code.claude.com/docs/_llms/ru.txt): Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы.
+- [Indonesian (220 pages)](https://code.claude.com/docs/_llms/id.txt): Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya.
+- [Brazilian Portuguese (220 pages)](https://code.claude.com/docs/_llms/pt-br.txt): Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos.
 
 
 # Source: https://platform.claude.com/llms.txt
@@ -482,18 +481,18 @@ The latest version of each Anthropic SDK and of the ant CLI is at https://platfo
 
 The full documentation is available in the following languages on https://platform.claude.com/docs:
 
-- English (en) - 992 pages - /docs - Content included below
-- German (Deutsch) (de) - 370 pages - /docs/de - Visit website for content
-- Spanish (Español) (es) - 370 pages - /docs/es - Visit website for content
-- French (Français) (fr) - 370 pages - /docs/fr - Visit website for content
-- Italian (Italiano) (it) - 370 pages - /docs/it - Visit website for content
-- Japanese (日本語) (ja) - 370 pages - /docs/ja - Visit website for content
-- Korean (한국어) (ko) - 370 pages - /docs/ko - Visit website for content
-- Portuguese (Português) (pt-BR) - 370 pages - /docs/pt-BR - Visit website for content
-- Russian (Русский) (ru) - 370 pages - /docs/ru - Visit website for content
-- Chinese Simplified (简体中文) (zh-CN) - 370 pages - /docs/zh-CN - Visit website for content
-- Chinese Traditional (繁體中文) (zh-TW) - 370 pages - /docs/zh-TW - Visit website for content
-- Indonesian (Bahasa Indonesia) (id) - 370 pages - /docs/id - Visit website for content
+- English (en) - 993 pages - /docs - Content included below
+- German (Deutsch) (de) - 371 pages - /docs/de - Visit website for content
+- Spanish (Español) (es) - 371 pages - /docs/es - Visit website for content
+- French (Français) (fr) - 371 pages - /docs/fr - Visit website for content
+- Italian (Italiano) (it) - 371 pages - /docs/it - Visit website for content
+- Japanese (日本語) (ja) - 371 pages - /docs/ja - Visit website for content
+- Korean (한국어) (ko) - 371 pages - /docs/ko - Visit website for content
+- Portuguese (Português) (pt-BR) - 371 pages - /docs/pt-BR - Visit website for content
+- Russian (Русский) (ru) - 371 pages - /docs/ru - Visit website for content
+- Chinese Simplified (简体中文) (zh-CN) - 371 pages - /docs/zh-CN - Visit website for content
+- Chinese Traditional (繁體中文) (zh-TW) - 371 pages - /docs/zh-TW - Visit website for content
+- Indonesian (Bahasa Indonesia) (id) - 371 pages - /docs/id - Visit website for content
 
 ---
 
@@ -629,6 +628,7 @@ The full documentation is available in the following languages on https://platfo
 - [Build in Console](https://platform.claude.com/docs/en/managed-agents/onboarding.md)
 - [Call the API](https://platform.claude.com/docs/en/managed-agents/self-hosted/call-the-api.md) - Call the API on a self-hosted server
 - [Choose an environment](https://platform.claude.com/docs/en/managed-agents/choosing-an-environment.md) - Choosing an agent environment
+- [Amazon Bedrock](https://platform.claude.com/docs/en/managed-agents/amazon-bedrock.md) - Claude Managed Agents for Amazon Bedrock
 - [Cloud environment setup](https://platform.claude.com/docs/en/managed-agents/environments.md)
 - [Cloud sandbox reference](https://platform.claude.com/docs/en/managed-agents/cloud-sandboxes-reference.md)
 - [Configuration reference](https://platform.claude.com/docs/en/managed-agents/self-hosted/configuration-reference.md)
@@ -1618,6 +1618,16 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Advanced API Usage — Cost Tracking](https://docs.grok.com/developers/cost-tracking.md)
 - [Advanced API Usage — Debugging Errors](https://docs.grok.com/developers/debugging.md)
 - [Advanced API Usage — Troubleshooting Reasoning](https://docs.grok.com/developers/advanced-api-usage/troubleshooting-reasoning.md)
+- [Advanced API Usage — Troubleshooting Tool Call IDs](https://docs.grok.com/developers/advanced-api-usage/troubleshooting-tool-call-ids.md)
+- [Advanced API Usage — TypeScript SDK](https://docs.grok.com/developers/sdk/typescript.md)
+- [Advanced API Usage — TypeScript SDK — Responses & Streaming](https://docs.grok.com/developers/sdk/typescript/responses.md)
+- [Advanced API Usage — TypeScript SDK — Structured Outputs](https://docs.grok.com/developers/sdk/typescript/structured-outputs.md)
+- [Advanced API Usage — TypeScript SDK — Tools](https://docs.grok.com/developers/sdk/typescript/tools.md)
+- [Advanced API Usage — TypeScript SDK — Images & Video](https://docs.grok.com/developers/sdk/typescript/images-and-video.md)
+- [Advanced API Usage — TypeScript SDK — Files & Batch](https://docs.grok.com/developers/sdk/typescript/files-and-batch.md)
+- [Advanced API Usage — TypeScript SDK — Voice](https://docs.grok.com/developers/sdk/typescript/voice.md)
+- [Advanced API Usage — TypeScript SDK — Models & Account](https://docs.grok.com/developers/sdk/typescript/models-and-account.md)
+- [Advanced API Usage — TypeScript SDK — Configuration & Errors](https://docs.grok.com/developers/sdk/typescript/configuration.md)
 - [Advanced API Usage — Cookbook](https://docs.grok.com/cookbook.md)
 - [Platforms](https://docs.grok.com/developers/community.md)
 - [Platforms — Google Cloud Vertex AI](https://docs.grok.com/developers/community/google-cloud-vertex-ai.md)
@@ -1866,6 +1876,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Security — Network controls](https://docs.grok.com/build/agents-window/security/network-controls.md)
 - [Security — OAuth applications](https://docs.grok.com/build/agents-window/security/oauth-applications.md)
 - [Security — Trusted issuers](https://docs.grok.com/build/agents-window/security/trusted-issuers.md)
+- [Security — Workload identity](https://docs.grok.com/build/agents-window/security/workload-identity.md)
 - [Admin API](https://docs.grok.com/build/agents-window/account/teams/admin-api.md)
 - [Admin API — Organization API](https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api.md)
 - [Admin API — Analytics API](https://docs.grok.com/build/agents-window/account/teams/analytics-api.md)
@@ -2015,6 +2026,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Teams and enterprises — Security](https://docs.grok.com/grok-bot/security.md)
 - [Teams and enterprises — Security FAQ](https://docs.grok.com/grok-bot/security-faq.md)
 - [Reference](https://docs.grok.com/grok-bot/settings-and-notifications.md)
+- [Reference — Routine triggers](https://docs.grok.com/grok-bot/routine-triggers.md)
 - [Reference — MCP support](https://docs.grok.com/grok-bot/mcp.md)
 - [Reference — Deep links](https://docs.grok.com/grok-bot/deep-links.md)
 - [Reference — Troubleshooting](https://docs.grok.com/grok-bot/troubleshooting.md)
@@ -2535,7 +2547,7 @@ Use this as a compact map of ChatGPT docs for Codex. Each page has a Markdown tw
 - [Codex Security plugin quickstart](https://learn.chatgpt.com/docs/security/plugin.md): Install the Codex Security plugin, run your first read-only scan, and review the result in Codex.
 - [Codex Security TypeScript SDK](https://learn.chatgpt.com/docs/security/sdk.md): Run Codex Security scans from TypeScript, select targets, inspect results, and manage scan lifecycle.
 - [Daybreak Defense Factory FAQ](https://learn.chatgpt.com/docs/security/faq.md): Understand cloud scan results, validation, patches, and commit monitoring.
-- [Daybreak notifications](https://learn.chatgpt.com/docs/security/notifications.md): Send Daybreak scan events to a workspace webhook.
+- [Daybreak notifications](https://learn.chatgpt.com/docs/security/notifications.md): Connect a webhook to Daybreak, choose scan events, and use JSON schemas and examples to build your receiver.
 - [Export and track security findings](https://learn.chatgpt.com/docs/security/plugin/export-findings.md): Export scan results or create issues and draft advisories.
 - [Fix and verify security findings](https://learn.chatgpt.com/docs/security/plugin/fix-findings.md): Generate a patch for a finding and verify that it fixes the issue.
 - [Import scanner findings into Daybreak](https://learn.chatgpt.com/docs/security/scanner-imports.md): Connect Wiz, Snyk Open Source, or Endor Labs, upload a scanner report, and choose which assessed findings to share.
