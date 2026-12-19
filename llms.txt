@@ -102,7 +102,7 @@
 - [Set up PR Steward](https://code.claude.com/docs/en/pr-steward-setup.md): Turn on PR Steward for your Claude organization: require reviews, add a repository, set spend limits, and choose when it starts and for which authors
 - [Work with PR Steward on a pull request](https://code.claude.com/docs/en/pr-steward-pull-requests.md): See what PR Steward adds to your GitHub pull request, give it instructions, start or stop it with a comment or a label, and limit what it does for you
 - [What PR Steward can access](https://code.claude.com/docs/en/pr-steward-security.md): Check which GitHub identity, permissions, and repositories PR Steward uses, where its sessions run, and what limits approvals and merges
-- [Troubleshoot PR Steward](https://code.claude.com/docs/en/pr-steward-troubleshooting.md): Fix a PR Steward that didn't start, stopped, or paused on a GitHub pull request, and resolve the messages that an Owner sees while setting it up
+- [Troubleshoot PR Steward](https://code.claude.com/docs/en/pr-steward-troubleshooting.md): Fix a PR Steward that didn't start, stopped, or paused on a GitHub pull request, and resolve the messages that you see while setting it up
 
 ##### Claude Approvals
 
@@ -351,6 +351,17 @@
 - [Self-hosted environments reference](https://code.claude.com/docs/en/self-hosted-environments-reference.md): Reference for the self-hosted runner and orchestrator: CLI flags, environment variables, and Prometheus metrics.
 - [Verify session identity in self-hosted environments](https://code.claude.com/docs/en/self-hosted-environments-identity.md): Verify the CLAUDE_CODE_SESSION_ACCESS_TOKEN JWT so services on your network can trust requests from sessions in your self-hosted environment.
 
+##### Self-hosted Agent Proxy
+
+- [Self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy.md): Understand the self-hosted Agent Proxy for self-hosted sessions: how requests flow through it, where credentials come from, and its main limits.
+- [Set up the self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md): Set up a self-hosted Agent Proxy on a Linux VM, place its key, and point your self-hosted runners at it.
+- [Deploy the self-hosted Agent Proxy to production](https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy.md): Check how runners register through the self-hosted Agent Proxy, plan for open paths and GitHub limits, and run the proxy in a Kubernetes pod.
+- [Credentials for the self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials.md): Keep credential values on the self-hosted Agent Proxy's side with secret references, and give the proxy its own AWS or Google Cloud identity.
+- [Request hooks and redaction for the self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks.md): Write a request hook for the self-hosted Agent Proxy, redact header and query values in the proxy's checks, or strip headers from requests.
+- [What the self-hosted Agent Proxy sends to Anthropic](https://code.claude.com/docs/en/self-hosted-agent-proxy-data.md): See what a self-hosted Agent Proxy sends to Anthropic: request checks, API calls, and relayed GitHub traffic, and how to keep values out.
+- [Update and troubleshoot the self-hosted Agent Proxy](https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting.md): Update or roll back the self-hosted Agent Proxy, respond to a leaked key or exposed machine, and look up the errors the proxy shows.
+- [Self-hosted Agent Proxy reference](https://code.claude.com/docs/en/self-hosted-agent-proxy-reference.md): Reference for the self-hosted Agent Proxy: settings, files, service setup, ports, and network.
+
 #### Model and responses
 
 - [Model configuration](https://code.claude.com/docs/en/model-config.md): Configure which model Claude Code uses, effort levels, extended context, and the auto-compact window
@@ -460,17 +471,17 @@
 
 ## Indexes
 
-- [French (230 pages)](https://code.claude.com/docs/_llms/fr.txt): Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources.
-- [German (230 pages)](https://code.claude.com/docs/_llms/de.txt): Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen.
-- [Italian (230 pages)](https://code.claude.com/docs/_llms/it.txt): Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse.
-- [Japanese (230 pages)](https://code.claude.com/docs/_llms/jp.txt): はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース.
-- [Spanish (230 pages)](https://code.claude.com/docs/_llms/es.txt): Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos.
-- [Korean (230 pages)](https://code.claude.com/docs/_llms/ko.txt): 시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스.
-- [Simplified Chinese (230 pages)](https://code.claude.com/docs/_llms/zh-cn.txt): 快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源.
-- [Traditional Chinese (230 pages)](https://code.claude.com/docs/_llms/zh-tw.txt): 快速入門, 使用 Claude Code 打造, 外掛, 管理, 設定, 參考資料, Agent SDK, 資源.
-- [Russian (230 pages)](https://code.claude.com/docs/_llms/ru.txt): Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы.
-- [Indonesian (230 pages)](https://code.claude.com/docs/_llms/id.txt): Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya.
-- [Brazilian Portuguese (230 pages)](https://code.claude.com/docs/_llms/pt-br.txt): Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos.
+- [French (238 pages)](https://code.claude.com/docs/_llms/fr.txt): Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources.
+- [German (238 pages)](https://code.claude.com/docs/_llms/de.txt): Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen.
+- [Italian (238 pages)](https://code.claude.com/docs/_llms/it.txt): Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse.
+- [Japanese (238 pages)](https://code.claude.com/docs/_llms/jp.txt): はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース.
+- [Spanish (238 pages)](https://code.claude.com/docs/_llms/es.txt): Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos.
+- [Korean (238 pages)](https://code.claude.com/docs/_llms/ko.txt): 시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스.
+- [Simplified Chinese (238 pages)](https://code.claude.com/docs/_llms/zh-cn.txt): 快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源.
+- [Traditional Chinese (238 pages)](https://code.claude.com/docs/_llms/zh-tw.txt): 快速入門, 使用 Claude Code 打造, 外掛, 管理, 設定, 參考資料, Agent SDK, 資源.
+- [Russian (238 pages)](https://code.claude.com/docs/_llms/ru.txt): Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы.
+- [Indonesian (238 pages)](https://code.claude.com/docs/_llms/id.txt): Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya.
+- [Brazilian Portuguese (238 pages)](https://code.claude.com/docs/_llms/pt-br.txt): Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos.
 
 
 # Source: https://platform.claude.com/llms.txt
@@ -497,18 +508,18 @@ The latest version of each Anthropic SDK and of the ant CLI is at https://platfo
 
 The full documentation is available in the following languages on https://platform.claude.com/docs:
 
-- English (en) - 1246 pages - /docs - Content included below
-- German (Deutsch) (de) - 499 pages - /docs/de - Visit website for content
-- Spanish (Español) (es) - 499 pages - /docs/es - Visit website for content
-- French (Français) (fr) - 499 pages - /docs/fr - Visit website for content
-- Italian (Italiano) (it) - 499 pages - /docs/it - Visit website for content
-- Japanese (日本語) (ja) - 499 pages - /docs/ja - Visit website for content
-- Korean (한국어) (ko) - 499 pages - /docs/ko - Visit website for content
-- Portuguese (Português) (pt-BR) - 499 pages - /docs/pt-BR - Visit website for content
-- Russian (Русский) (ru) - 499 pages - /docs/ru - Visit website for content
-- Chinese Simplified (简体中文) (zh-CN) - 499 pages - /docs/zh-CN - Visit website for content
-- Chinese Traditional (繁體中文) (zh-TW) - 499 pages - /docs/zh-TW - Visit website for content
-- Indonesian (Bahasa Indonesia) (id) - 499 pages - /docs/id - Visit website for content
+- English (en) - 1257 pages - /docs - Content included below
+- German (Deutsch) (de) - 510 pages - /docs/de - Visit website for content
+- Spanish (Español) (es) - 510 pages - /docs/es - Visit website for content
+- French (Français) (fr) - 510 pages - /docs/fr - Visit website for content
+- Italian (Italiano) (it) - 510 pages - /docs/it - Visit website for content
+- Japanese (日本語) (ja) - 510 pages - /docs/ja - Visit website for content
+- Korean (한국어) (ko) - 510 pages - /docs/ko - Visit website for content
+- Portuguese (Português) (pt-BR) - 510 pages - /docs/pt-BR - Visit website for content
+- Russian (Русский) (ru) - 510 pages - /docs/ru - Visit website for content
+- Chinese Simplified (简体中文) (zh-CN) - 510 pages - /docs/zh-CN - Visit website for content
+- Chinese Traditional (繁體中文) (zh-TW) - 510 pages - /docs/zh-TW - Visit website for content
+- Indonesian (Bahasa Indonesia) (id) - 510 pages - /docs/id - Visit website for content
 
 ---
 
@@ -550,6 +561,7 @@ The full documentation is available in the following languages on https://platfo
 - [Change tools or instructions](https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/change-tools-or-instructions.md) - Change tools or instructions without failing the prefix check
 - [Check a tunnel](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/check-a-tunnel.md) - Check an MCP tunnel in Claude Enterprise
 - [Citations](https://platform.claude.com/docs/en/build-with-claude/citations.md)
+- [Classify content](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/classify-content.md) - Classifying content with structured outputs
 - [Amazon Bedrock (mantle)](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock.md) - Claude in Amazon Bedrock (bedrock-mantle)
 - [Microsoft Foundry](https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry.md) - Claude in Microsoft Foundry
 - [Anthropic-managed](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed.md) - Claude Models on Google Cloud (Anthropic managed)
@@ -557,6 +569,7 @@ The full documentation is available in the following languages on https://platfo
 - [Amazon Bedrock (runtime)](https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy.md) - Claude on Amazon Bedrock (bedrock-runtime)
 - [Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws.md)
 - [Code execution tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool.md)
+- [With strict tool use](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md) - Combining JSON outputs and strict tool use
 - [Keep thinking blocks valid](https://platform.claude.com/docs/en/build-with-claude/compaction-thinking-blocks.md) - Compaction and preserved thinking
 - [Threshold compaction](https://platform.claude.com/docs/en/build-with-claude/compaction-threshold.md) - Compaction at a token threshold
 - [Compact in the background](https://platform.claude.com/docs/en/build-with-claude/compaction-background.md) - Compaction in the background
@@ -574,11 +587,13 @@ The full documentation is available in the following languages on https://platfo
 - [Overview](https://platform.claude.com/docs/en/build-with-claude/effort.md) - Effort
 - [Embeddings](https://platform.claude.com/docs/en/build-with-claude/embeddings.md)
 - [Extended thinking (legacy)](https://platform.claude.com/docs/en/build-with-claude/extended-thinking.md) - Extended thinking
+- [Extract data](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/extract-data.md) - Extracting data with structured outputs
 - [Fallback credit](https://platform.claude.com/docs/en/build-with-claude/fallback-credit.md)
 - [Fast mode](https://platform.claude.com/docs/en/build-with-claude/fast-mode.md)
 - [Files API](https://platform.claude.com/docs/en/build-with-claude/files.md)
 - [Fine-grained tool streaming](https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming.md)
 - [Fix the 400 error](https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/fix-bound-to-a-different-conversation.md) - Fix a thinking block bound to a different conversation
+- [Format API responses](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses.md) - Formatting API responses with structured outputs
 - [Get your API key](https://platform.claude.com/docs/en/get-api-key.md) - Get your Claude API key
 - [Handle async tool output safely](https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely.md)
 - [Streaming refusals](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals.md) - Handle streaming refusals
@@ -633,7 +648,9 @@ The full documentation is available in the following languages on https://platfo
 - [Stop reasons and fallback](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons.md)
 - [Streaming Messages](https://platform.claude.com/docs/en/build-with-claude/streaming.md) - Streaming messages
 - [Strict tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use.md)
-- [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md)
+- [Overview](https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md) - Structured outputs
+- [Schema rules](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules.md) - Structured outputs schema rules
+- [SDK helpers](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/sdk-helpers.md) - Structured outputs SDK helpers
 - [Task budgets (beta)](https://platform.claude.com/docs/en/build-with-claude/task-budgets.md) - Task budgets
 - [Text editor tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool.md)
 - [Text watermark](https://platform.claude.com/docs/en/build-with-claude/text-watermark.md)
@@ -646,6 +663,7 @@ The full documentation is available in the following languages on https://platfo
 - [Tool search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool.md)
 - [Tool use with prompt caching](https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching.md)
 - [Troubleshooting](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/troubleshooting.md) - Troubleshoot MCP tunnels
+- [Troubleshooting](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting.md) - Troubleshooting structured outputs
 - [Troubleshooting](https://platform.claude.com/docs/en/build-with-claude/thinking-troubleshooting.md) - Troubleshooting thinking
 - [Troubleshooting](https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use.md) - Troubleshooting tool use
 - [Tutorial: Build a tool-using agent](https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent.md)
@@ -656,6 +674,7 @@ The full documentation is available in the following languages on https://platfo
 - [Microsoft Entra ID](https://platform.claude.com/docs/en/manage-claude/wif-providers/azure.md) - Use WIF with Microsoft Entra ID
 - [Okta](https://platform.claude.com/docs/en/manage-claude/wif-providers/okta.md) - Use WIF with Okta
 - [SPIFFE](https://platform.claude.com/docs/en/manage-claude/wif-providers/spiffe.md) - Use WIF with SPIFFE
+- [Raw JSON schema](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema.md) - Using a raw JSON schema for structured outputs
 - [Skills in the API](https://platform.claude.com/docs/en/build-with-claude/skills-guide.md) - Using Agent Skills with the API
 - [Using the Messages API](https://platform.claude.com/docs/en/build-with-claude/working-with-messages.md)
 - [Overview](https://platform.claude.com/docs/en/build-with-claude/vision.md) - Vision
@@ -820,10 +839,13 @@ The full documentation is available in the following languages on https://platfo
 - [Overview](https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude.md) - Let people sign in with Claude (EAP)
 - [From your connector](https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-from-your-connector.md) - Let people sign up from your connector (EAP)
 - [Limit key to workspaces](https://platform.claude.com/docs/en/manage-claude/cmek-aws-kms-workspaces.md) - Limit an AWS KMS key to specific workspaces
+- [Setup](https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/setup.md) - Link a cloud account
 - [Link and bill a customer](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-and-bill-a-customer.md)
 - [Buttons](https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons.md) - Link your Claude organization button
 - [Overview](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing.md) - Linked billing
 - [Errors](https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/errors.md) - Linked billing errors
+- [Overview](https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts.md) - Linked cloud accounts
+- [Troubleshooting](https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/troubleshooting.md) - Linked cloud accounts troubleshooting
 - [Organizations, users, roles, groups, and settings](https://platform.claude.com/docs/en/manage-claude/compliance-org-data.md) - List organizations, users, roles, groups, and settings
 - [Bundle plugins](https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md) - Manage a Claude Tag Bundle's plugins
 - [Bundle repositories](https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md) - Manage a Claude Tag Bundle's repositories
@@ -2088,11 +2110,13 @@ Add the programming language you want code examples in to the `Accept-Language` 
 
 - [Cloud Agents — Overview](https://docs.grok.com/build/agents-window/cloud-agent.md)
 - [Cloud Agents — Overview — Quick guide](https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents.md)
+- [Cloud Agents — Overview — Mobile development guide](https://docs.grok.com/build/agents-window/cloud-agent/mobile-development.md)
 - [Cloud Agents — Environment setup](https://docs.grok.com/build/agents-window/cloud-agent/setup.md)
 - [Cloud Agents — Environment setup — Configuration in code](https://docs.grok.com/build/agents-window/cloud-agent/configuration-in-code.md)
 - [Cloud Agents — Environment setup — Base configuration](https://docs.grok.com/build/agents-window/cloud-agent/base-configuration.md)
 - [Cloud Agents — Environment setup — Docker image](https://docs.grok.com/build/agents-window/cloud-agent/docker-image.md)
 - [Cloud Agents — Environment setup — Windows Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent/windows.md)
+- [Cloud Agents — Environment setup — macOS Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent/macos.md)
 - [Cloud Agents — Environment setup — Nested virtualization](https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md)
 - [Cloud Agents — Best practices](https://docs.grok.com/build/agents-window/cloud-agent/best-practices.md)
 - [Cloud Agents — Choose where agents run](https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/choose-runtime.md)
@@ -2152,6 +2176,16 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Origin — Code tours](https://docs.grok.com/build/agents-window/origin/code-tours.md)
 - [Origin — Browse](https://docs.grok.com/build/agents-window/origin/browse.md)
 - [Origin — Agents](https://docs.grok.com/build/agents-window/origin/agents.md)
+- [Origin — CI](https://docs.grok.com/build/agents-window/origin/ci.md)
+- [Origin — CI — Get started](https://docs.grok.com/build/agents-window/origin/ci/getting-started.md)
+- [Origin — CI — Choosing jobs](https://docs.grok.com/build/agents-window/origin/ci/choosing-jobs.md)
+- [Origin — CI — Inside a job](https://docs.grok.com/build/agents-window/origin/ci/job-environment.md)
+- [Origin — CI — Network access](https://docs.grok.com/build/agents-window/origin/ci/network-access.md)
+- [Origin — CI — Cloud credentials (OIDC)](https://docs.grok.com/build/agents-window/origin/ci/oidc.md)
+- [Origin — CI — Results and reruns](https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns.md)
+- [Origin — CI — Caching and outputs](https://docs.grok.com/build/agents-window/origin/ci/caching-and-outputs.md)
+- [Origin — CI — Limits](https://docs.grok.com/build/agents-window/origin/ci/limits.md)
+- [Origin — CI — Config reference](https://docs.grok.com/build/agents-window/origin/ci/config-reference.md)
 - [Origin — CloneKit CI](https://docs.grok.com/build/agents-window/origin/clonekit-ci.md)
 - [Origin — Apps](https://docs.grok.com/build/agents-window/origin/apps.md)
 - [Origin — Apps — Build an app](https://docs.grok.com/build/agents-window/origin/apps/build-app.md)
@@ -2382,6 +2416,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [GitLab](https://docs.grok.com/build/agents-window/agent-sdk/guides/gitlab.md): Review merge requests, answer notes, and triage failed pipelines on GitLab.com or self-managed GitLab.
 - [Bitbucket](https://docs.grok.com/build/agents-window/agent-sdk/guides/bitbucket.md): Review pull requests, answer comments, and triage pushes on Bitbucket Cloud or Data Center.
 - [PagerDuty](https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty.md): Respond to PagerDuty incidents by investigating a page, following it through acknowledgement and resolution, and ignoring your own actions.
+- [Linear](https://docs.grok.com/build/agents-window/agent-sdk/guides/linear.md): Start a turn for each new Linear issue, so your agent can triage a ticket as soon as someone files it.
 - [Extensions](https://docs.grok.com/build/agents-window/agent-sdk/reference/extensions.md): Mount a namespaced package of tools, skills, connections, and other agent capabilities, then inspect or override what it adds.
 - [Grok Build cloud agents](https://docs.grok.com/build/agents-window/agent-sdk/guides/cloud-agents.md): Let an Agent SDK agent hand coding work to Grok Build cloud agents and steer them: mount the extension and pick the repositories it may touch.
 - [Self-improvement](https://docs.grok.com/build/agents-window/agent-sdk/guides/improve.md): Let an agent propose a change to its own source through a branch and pull request, with review and deployment kept separate.
@@ -2722,7 +2757,7 @@ Use this as a compact map of ChatGPT docs for Codex. Each page has a Markdown tw
 - [ChatGPT Voice](https://learn.chatgpt.com/docs/features/voice.md): Talk to ChatGPT or Codex in the desktop app.
 - [Codex Micro](https://learn.chatgpt.com/docs/features/codex-micro.md): Your command center for Codex chats.
 - [Composer Predictions](https://learn.chatgpt.com/docs/features/composer-predictions.md): Get suggestions for your next message.
-- [Skydive](https://learn.chatgpt.com/docs/features/skydive.md): Control your Mac by voice and steer ChatGPT as it works.
+- [Skydive](https://learn.chatgpt.com/docs/features/skydive.md): Control your Mac or Windows PC by voice and steer ChatGPT as it works.
 
 ## Get Started With Chatgpt
 - [Get started with ChatGPT](https://learn.chatgpt.com/docs/get-started-with-chatgpt.md): Choose thinking effort for a quick answer or a longer task, add context, and refine the result.
